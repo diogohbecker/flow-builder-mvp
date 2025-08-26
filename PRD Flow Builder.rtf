@@ -1,0 +1,58 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red45\green45\blue45;\red255\green255\blue255;}
+{\*\expandedcolortbl;;\cssrgb\c23137\c23137\c23137;\cssrgb\c100000\c100000\c100000\c90196;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww26540\viewh18780\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf2 \cb3 \expnd0\expndtw0\kerning0
+Build a web application to manage and edit user acquisition flows for Nubank\
+\
+Core Features:\
+1) Product Flows Management:\
+	Allow creation, change, delete flows for different products: e.g., Credit Card, Account, Loan, Crypto. For each country: BR, CO, MX.\
+	Each flow has its own set of steps, conditions and data fields (data fields can be configured with type, maximum length, etc)\
+\
+2) Customizable Steps:\
+Each step in the flow can ask for specific fields (e.g., name, document, income). \
+Include validation per field (e.g., required, format).\
+Admin can define the order, required fields, and conditions to move forward.\
+Conditional logic: if user answers X, go to step A, else go to step B.\
+Allow to add design for the UI.\
+\
+3) Version Control:\
+Support multiple versions of the same flow. Keep history of changes.\
+Allow rolling back or previewing previous versions.\
+\
+4) State Persistence:\
+Store the user\'92s progress for 15 days, even if they drop out.\
+When user returns, restore their progress to the correct step.\
+Use localStorage or server cache with expiration logic.\
+\
+5) Smart Routing & Branching:\
+Support flows that change paths based on user input.\
+Allow returning to previous steps or jumping to a later step when conditions are met.\
+\
+6) Communication settings:\
+Allow defining communications to be sent accordingly to each step finished in a flow.\
+\
+\
+7) Conversion Optimization:\
+	Follow best practices for growth funnels:\
+	Progressive disclosure (one question per screen)\
+	Friendly UI/UX optimized for mobile\
+	Auto-save input\
+	Simple, clear copywriting\
+	Funnel analytics (optional: step drop-off, time per step)\
+\
+8) Tech Stack Suggestions:\
+Frontend: React + Tailwind\
+State Management: Zustand or Redux\
+Backend: Node.js or Supabase (for quick prototyping)\
+Optional: Add analytics hooks for each funnel step\
+\
+Consider:\
+Nubank's design system: https://docs.google.com/presentation/d/1Kz8sJSRE62LIesLovsjNQGn3iEDQ4lkEjRo1hpy7jNo/edit?slide=id.g2a379875870_0_658#slide=id.g2a379875870_0_658\
+\
+Make the code modular and well-commented so it can be extended later. Prioritize usability and developer experience.}
